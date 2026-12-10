@@ -18,6 +18,11 @@
       "children": []
     },
     {
+      "name": "Message us",
+      "url": "sms://+1-210-998-0647",
+      "children": []
+    },
+    {
       "name": "Call Brady Diesel",
       "url": "tel:+12109980647",
       "hasChildren": false,
@@ -47,11 +52,6 @@
           "url": "/404"
         }
       ]
-    },
-    {
-      "name": "Message us",
-      "url": "sms://+1-210-998-0647",
-      "children": []
     }
   ],
   "footer": [
