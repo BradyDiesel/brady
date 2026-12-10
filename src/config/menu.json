@@ -47,6 +47,11 @@
           "url": "/404"
         }
       ]
+    },
+    {
+      "name": "Send a message",
+      "url": "sms://+1-210-998-0647",
+      "children": []
     }
   ],
   "footer": [
